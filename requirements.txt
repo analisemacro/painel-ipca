@@ -1,0 +1,9 @@
+# Pacotes do painel, com a versão instalada neste projeto
+chatlas==0.23.0
+# Não aparece no código: o chatlas usa para falar com o Gemini
+google-genai==3.12.0
+pandas==3.1.2
+plotnine==0.15.9
+python-dotenv==1.2.4
+shiny==1.11.0
+shinychat==0.8.0
